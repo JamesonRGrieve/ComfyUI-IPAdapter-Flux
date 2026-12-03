@@ -53,8 +53,9 @@ def forward_orig_ipa(
     txt_ids: Tensor,
     timesteps: Tensor,
     y: Tensor,
-    guidance: Tensor|None = None,
+    guidance: Tensor = None,
     control=None,
+    timestep_zero_index=None,
     transformer_options={},
     attn_mask: Tensor = None,
 ) -> Tensor:
